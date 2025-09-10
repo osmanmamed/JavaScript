@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>String — Tipos de Dados JS</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;max-width:800px;margin:24px auto;padding:0 16px}
+    .btn{padding:10px 16px;border:0;border-radius:8px;background:#4caf50;color:#fff;cursor:pointer}
+    .code{background:#f1f3f5;padding:12px;border-radius:10px;overflow:auto}
+    .back{margin-top:20px;display:inline-block}
+    #saida{white-space:pre-wrap;background:#fff;border:1px solid #eaeaea;border-radius:8px;padding:12px;margin-top:10px}
+  </style>
+</head>
+<body>
+  <h1>String</h1>
+  <p><b>O que é?</b> <i>String</i> representa <b>texto</b> em JavaScript (entre aspas simples, duplas ou crase).</p>
+  <p><b>Quando usar?</b> Para guardar nomes, mensagens, rótulos, conteúdos que não são números.</p>
+
+  <h3>Exemplo</h3>
+  <div class="code"><code>
+// Exemplo de String
+const nome = "Maria";
+const saudacao = `Olá, ${nome}!`;
+console.log(saudacao); // "Olá, Maria!"
+  </code></div>
+
+  <button class="btn" onclick="executar()">Executar exemplo</button>
+  <div id="saida"></div>
+
+  <p><a class="back" href="index.html">← Voltar ao menu</a></p>
+
+  <script>
+    function executar(){
+      const nome = "Maria";
+      const saudacao = `Olá, ${nome}!`;
+      document.getElementById('saida').textContent = saudacao;
+    }
+  </script>
+</body>
+</html>

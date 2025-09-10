@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Symbol — Tipos de Dados JS</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;max-width:800px;margin:24px auto;padding:0 16px}
+    .btn{padding:10px 16px;border:0;border-radius:8px;background:#4caf50;color:#fff;cursor:pointer}
+    .code{background:#f1f3f5;padding:12px;border-radius:10px;overflow:auto}
+    .back{margin-top:20px;display:inline-block}
+    #saida{white-space:pre-wrap;background:#fff;border:1px solid #eaeaea;border-radius:8px;padding:12px;margin-top:10px}
+  </style>
+</head>
+<body>
+  <h1>Symbol</h1>
+  <p><b>O que é?</b> Um valor <b>único e imutável</b>, usado como identificador.</p>
+  <p><b>Quando usar?</b> Para chaves únicas em objetos ou para evitar colisões de nomes.</p>
+
+  <h3>Exemplo</h3>
+  <div class="code"><code>
+// Exemplo de Symbol
+const id1 = Symbol('id');
+const id2 = Symbol('id');
+console.log(id1 === id2); // false (sempre únicos)
+  </code></div>
+
+  <button class="btn" onclick="executar()">Executar exemplo</button>
+  <div id="saida"></div>
+
+  <p><a class="back" href="index.html">← Voltar ao menu</a></p>
+
+  <script>
+    function executar(){
+      const id1 = Symbol('id');
+      const id2 = Symbol('id');
+      const iguais = id1 === id2;
+      document.getElementById('saida').textContent =
+        `id1 === id2 ? ${iguais} (cada Symbol é único)`;
+    }
+  </script>
+</body>
+</html>

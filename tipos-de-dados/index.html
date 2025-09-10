@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  
+  <title>Tipos de Dados em JavaScript</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f4f4f9;
+      padding: 20px;
+    }
+    h1 {
+      color: #333;
+    }
+    button {
+      margin: 8px;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      background-color: #4CAF50;
+      color: white;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+    p {
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <h1>Apresentação: Tipos de Dados em JavaScript</h1>
+  <p>Clique em um botão e veja o resultado no console do navegador (F12 → Console).</p>
+
+  <button onclick="window.location.href='string.html'">String</button>
+<button onclick="window.location.href='number.html'">Number</button>
+<button onclick="window.location.href='boolean.html'">Boolean</button>
+<button onclick="window.location.href='undefined.html'">Undefined</button>
+<button onclick="window.location.href='null.html'">Null</button>
+<button onclick="window.location.href='symbol.html'">Symbol</button>
+<button onclick="window.location.href='bigint.html'">BigInt</button>
+
+  <script>
+    function carregar(arquivo) {
+      // Remove scripts antigos antes de carregar outro
+      let antigo = document.getElementById("codigo");
+      if (antigo) antigo.remove();
+
+      // Cria um novo script
+      let script = document.createElement("script");
+      script.src = arquivo;
+      script.id = "codigo";
+      document.body.appendChild(script);
+
+      console.clear();
+      console.log("✅ Executando:", arquivo);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>BigInt — Tipos de Dados JS</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;max-width:800px;margin:24px auto;padding:0 16px}
+    .btn{padding:10px 16px;border:0;border-radius:8px;background:#4caf50;color:#fff;cursor:pointer}
+    .code{background:#f1f3f5;padding:12px;border-radius:10px;overflow:auto}
+    .back{margin-top:20px;display:inline-block}
+    #saida{white-space:pre-wrap;background:#fff;border:1px solid #eaeaea;border-radius:8px;padding:12px;margin-top:10px}
+  </style>
+</head>
+<body>
+  <h1>BigInt</h1>
+  <p><b>O que é?</b> Tipo para <b>inteiros muito grandes</b>, além do limite de <code>Number</code>.</p>
+  <p><b>Quando usar?</b> Em cálculos com inteiros gigantes (criptografia, precisão exata).</p>
+
+  <h3>Exemplo</h3>
+  <div class="code"><code>
+// Exemplo de BigInt
+const grande = 9007199254740993n; // maior que Number.MAX_SAFE_INTEGER
+const soma = grande + 7n;
+console.log(soma); // 9007199254741000n
+  </code></div>
+
+  <button class="btn" onclick="executar()">Executar exemplo</button>
+  <div id="saida"></div>
+
+  <p><a class="back" href="index.html">← Voltar ao menu</a></p>
+
+  <script>
+    function executar(){
+      const grande = 9007199254740993n;
+      const soma = grande + 7n;
+      document.getElementById('saida').textContent =
+        `Número grande: ${grande}\nNúmero grande + 7n = ${soma}`;
+    }
+  </script>
+</body>
+</html>
