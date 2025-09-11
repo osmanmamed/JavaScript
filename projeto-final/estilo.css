@@ -49,4 +49,20 @@ h1 {
 
     max-width: 100%;
     display: block;
- }
+    
+}
+
+.flex {
+
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 800px;
+    
+}
+
+.flex > div {
+
+    flex: 1 1 200px;
+    margin: 10px;
+
+}
