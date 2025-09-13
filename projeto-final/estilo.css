@@ -30,6 +30,7 @@ a {
 
 .menu li {
     margin-left: 10px;
+   
     
 }
 
@@ -46,7 +47,8 @@ h1 {
     margin-top: 100px;
 }
  img {
-
+    filter: grayscale(80%);
+    transition: all 0.3s ease;
     max-width: 100%;
     display: block;
     
@@ -57,6 +59,7 @@ h1 {
     display: flex;
     flex-wrap: wrap;
     max-width: 800px;
+ 
     
 }
 
@@ -64,5 +67,6 @@ h1 {
 
     flex: 1 1 200px;
     margin: 10px;
+    
 
 }
